@@ -1,8 +1,0 @@
-{
-  "appId": "bo.tucelu.reparacion",
-  "appName": "TU CELU",
-  "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
-}
