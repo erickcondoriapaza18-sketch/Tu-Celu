@@ -2,7 +2,7 @@
   "name": "TU CELU - Reparación y Delivery",
   "short_name": "TU CELU",
   "start_url": "./index.html",
-  "display": "standalone",
+  "display": "standalone"
   "background_color": "#191919",
   "theme_color": "#FF6900",
   "orientation": "portrait",
